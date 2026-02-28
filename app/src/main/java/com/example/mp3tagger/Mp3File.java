@@ -1,0 +1,29 @@
+package com.example.mp3tagger;
+
+import android.net.Uri;
+
+public class Mp3File {
+    private String name;
+    private Uri uri;
+
+    public Mp3File(String name, Uri uri) {
+        this.name = name;
+        this.uri = uri;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public Uri getUri() {
+        return uri;
+    }
+
+    public void setUri(Uri uri) {
+        this.uri = uri;
+    }
+}

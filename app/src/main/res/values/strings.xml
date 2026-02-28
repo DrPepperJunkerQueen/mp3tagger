@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">MP3 Tagger</string>
+    
+    <!-- MainActivity -->
+    <string name="btn_import">Importuj pliki MP3</string>
+    <string name="imported_files">Importowane pliki:</string>
+    <string name="no_files">Brak importowanych plików</string>
+    
+    <!-- Mp3Adapter -->
+    <string name="btn_edit">Edytuj</string>
+    <string name="file_name">Nazwa pliku</string>
+    
+    <!-- MetadataEditActivity -->
+    <string name="edit_metadata_title">Edycja metadanych MP3</string>
+    <string name="hint_title">Tytuł</string>
+    <string name="hint_artist">Artysta</string>
+    <string name="hint_album">Album</string>
+    <string name="hint_year">Rok</string>
+    <string name="hint_genre">Gatunek</string>
+    <string name="btn_save">Zapisz</string>
+    <string name="btn_cancel">Anuluj</string>
+    
+    <!-- Toast messages -->
+    <string name="file_not_found">Nie znaleziono pliku</string>
+    <string name="metadata_load_error">Błąd wczytywania metadanych</string>
+    <string name="metadata_save_error">Błąd zapisu metadanych</string>
+    <string name="file_saved">Zapisano jako: %1$s</string>
+    <string name="loading">Ładowanie...</string>
+    <string name="saving">Zapisywanie...</string>
+    
+    <!-- Permissions -->
+    <string name="permission_required">Wymagane uprawnienie do odczytu plików</string>
+    <string name="permission_denied">Odmowa dostępu do plików</string>
+</resources>
